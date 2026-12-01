@@ -7,6 +7,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- The WeoInvoice integration shows the WeoInvoice icon in the Fluent Forms integrations list. Before, it had no icon.
+
 ## [1.0.0] - 2026-11-24
 
 ### Added

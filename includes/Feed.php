@@ -56,6 +56,7 @@ class Feed extends IntegrationManagerController {
 
 		$this->category    = 'payment';
 		$this->description = __( 'Issue a WeoInvoice fiscal document when a payment completes.', 'fluentform-weoinvoice' );
+		$this->logo        = OUTSTAND_FLUENTFORM_WEOINVOICE_URL . 'assets/images/weoinvoice.png';
 	}
 
 	/**

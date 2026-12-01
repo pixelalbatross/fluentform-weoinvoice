@@ -130,6 +130,18 @@ class FeedTest extends WP_UnitTestCase {
 	}
 
 	/**
+	 * The integration logo points to the bundled icon file.
+	 *
+	 * @return void
+	 */
+	public function test_logo_points_to_bundled_icon(): void {
+		$feed = new Feed( wpFluentForm() );
+
+		$this->assertSame( OUTSTAND_FLUENTFORM_WEOINVOICE_URL . 'assets/images/weoinvoice.png', $feed->logo );
+		$this->assertFileExists( OUTSTAND_FLUENTFORM_WEOINVOICE_PATH . 'assets/images/weoinvoice.png' );
+	}
+
+	/**
 	 * The notify method is a deliberate no-op (emission happens on payment status change).
 	 *
 	 * @return void

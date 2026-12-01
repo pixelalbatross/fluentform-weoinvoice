@@ -1,6 +1,6 @@
 {
   "name": "fluentform-weoinvoice",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Issues a WeoInvoice fiscal document when a Fluent Forms payment completes, by posting an order-agnostic invoice payload to WeoInvoice.",
   "contributors": [
     {

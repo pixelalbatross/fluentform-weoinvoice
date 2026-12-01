@@ -7,6 +7,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-01
+
 ### Fixed
 
 - The WeoInvoice integration shows the WeoInvoice icon in the Fluent Forms integrations list. Before, it had no icon.
@@ -25,5 +27,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Debug logging is turned on with `OUTSTAND_FLUENTFORM_WEOINVOICE_DEBUG` and redacts personal data.
 - Uninstalling the plugin deletes its global settings.
 
-[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.0...HEAD
+[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.1...HEAD
+[1.0.1]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.0...1.0.1
 [1.0.0]: https://github.com/pixelalbatross/fluentform-weoinvoice/releases/tag/1.0.0

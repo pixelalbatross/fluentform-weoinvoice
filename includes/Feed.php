@@ -81,10 +81,10 @@ class Feed extends IntegrationManagerController {
 					'placeholder' => __( 'WeoInvoice API Key', 'fluentform-weoinvoice' ),
 				],
 				'taxreason' => [
-					'type'        => 'text',
-					'label'       => __( 'VAT Exemption Code', 'fluentform-weoinvoice' ),
-					'label_tips'  => __( 'The Portuguese VAT exemption M-code applied to each line (default M07).', 'fluentform-weoinvoice' ),
-					'placeholder' => 'M07',
+					'type'       => 'select',
+					'label'      => __( 'VAT Exemption Code', 'fluentform-weoinvoice' ),
+					'label_tips' => __( 'The Portuguese VAT exemption M-code applied to each line (default M07).', 'fluentform-weoinvoice' ),
+					'options'    => self::tax_reasons(),
 				],
 				'country'   => [
 					'type'        => 'text',
@@ -302,14 +302,14 @@ class Feed extends IntegrationManagerController {
 	}
 
 	/**
-	 * The configured VAT exemption M-code.
+	 * The configured VAT exemption M-code. An empty or unknown code falls back to M07.
 	 *
 	 * @return string
 	 */
 	public static function global_taxreason(): string {
 		$taxreason = (string) self::settings()['taxreason'];
 
-		if ( '' === $taxreason ) {
+		if ( ! array_key_exists( $taxreason, self::tax_reasons() ) ) {
 			$taxreason = 'M07';
 		}
 
@@ -329,6 +329,45 @@ class Feed extends IntegrationManagerController {
 		}
 
 		return $country;
+	}
+
+	/**
+	 * The Portuguese VAT exemption M-codes that WeoInvoice accepts, keyed by code.
+	 *
+	 * The labels are the official Portuguese reasons, so they are not translated.
+	 *
+	 * @return array<string,string>
+	 */
+	public static function tax_reasons(): array {
+		return [
+			'M01' => 'M01 – Artigo 16.º n.º 6 do CIVA',
+			'M02' => 'M02 – Artigo 6.º do DL n.º 198/90',
+			'M04' => 'M04 – Isento Artigo 13.º do CIVA',
+			'M05' => 'M05 – Isento Artigo 14.º do CIVA',
+			'M06' => 'M06 – Isento Artigo 15.º do CIVA',
+			'M07' => 'M07 – Isento Artigo 9.º do CIVA',
+			'M09' => 'M09 – IVA não confere direito a dedução',
+			'M10' => 'M10 – IVA Regime de isenção',
+			'M11' => 'M11 – Regime particular do tabaco',
+			'M12' => 'M12 – Margem de lucro – Agências de viagens',
+			'M13' => 'M13 – Margem de lucro – Bens em segunda mão',
+			'M14' => 'M14 – Margem de lucro – Objetos de arte',
+			'M15' => 'M15 – Margem de lucro – Coleção e antiguidades',
+			'M16' => 'M16 – Isento Artigo 14.º do RITI',
+			'M19' => 'M19 – Outras isenções',
+			'M20' => 'M20 – IVA regime forfetário',
+			'M21' => 'M21 – IVA não confere direito à dedução',
+			'M25' => 'M25 – Mercadorias à consignação',
+			'M30' => 'M30 – IVA autoliquidação',
+			'M31' => 'M31 – IVA autoliquidação',
+			'M32' => 'M32 – IVA autoliquidação',
+			'M33' => 'M33 – IVA autoliquidação',
+			'M40' => 'M40 – IVA autoliquidação',
+			'M41' => 'M41 – IVA autoliquidação',
+			'M42' => 'M42 – IVA autoliquidação',
+			'M43' => 'M43 – IVA autoliquidação',
+			'M99' => 'M99 – Não sujeito; não tributado',
+		];
 	}
 
 	/**

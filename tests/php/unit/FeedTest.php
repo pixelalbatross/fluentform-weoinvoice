@@ -100,6 +100,44 @@ class FeedTest extends WP_UnitTestCase {
 	}
 
 	/**
+	 * A stored VAT M-code that is not in the exemption list falls back to M07.
+	 *
+	 * @return void
+	 */
+	public function test_global_taxreason_unknown_code_defaults(): void {
+		update_option( Feed::OPTION_KEY, [ 'taxreason' => 'M7' ] );
+		$this->assertSame( 'M07', Feed::global_taxreason() );
+
+		delete_option( Feed::OPTION_KEY );
+	}
+
+	/**
+	 * The exemption list holds the WeoInvoice M-codes, keyed by code.
+	 *
+	 * @return void
+	 */
+	public function test_tax_reasons_lists_known_codes(): void {
+		$reasons = Feed::tax_reasons();
+
+		$this->assertArrayHasKey( 'M07', $reasons );
+		$this->assertArrayHasKey( 'M99', $reasons );
+		$this->assertArrayNotHasKey( 'M03', $reasons );
+		$this->assertStringStartsWith( 'M07 ', $reasons['M07'] );
+	}
+
+	/**
+	 * The global VAT exemption field is a select of the exemption list.
+	 *
+	 * @return void
+	 */
+	public function test_global_taxreason_field_is_select(): void {
+		$fields = ( new Feed( wpFluentForm() ) )->getGlobalFields( [] );
+
+		$this->assertSame( 'select', $fields['fields']['taxreason']['type'] );
+		$this->assertSame( Feed::tax_reasons(), $fields['fields']['taxreason']['options'] );
+	}
+
+	/**
 	 * The default country reads the stored value and defaults to PT when empty.
 	 *
 	 * @return void

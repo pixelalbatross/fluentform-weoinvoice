@@ -7,6 +7,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- The VAT exemption code in the global settings is a list of the Portuguese M-codes that WeoInvoice accepts. Before, it was a text field.
+- An unknown stored VAT exemption code falls back to `M07`. Before, the plugin sent the unknown code to WeoInvoice.
+
 ## [1.0.1] - 2026-12-01
 
 ### Fixed

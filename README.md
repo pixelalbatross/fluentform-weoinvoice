@@ -38,7 +38,7 @@ composer require outstand/fluentform-weoinvoice
 
 ## Setup
 
-1. In **Fluent Forms → Settings → Integrations**, open **WeoInvoice** and enter your API key. Optionally set the default VAT exemption M-code (default `M07`) and default country (default `PT`).
+1. In **Fluent Forms → Settings → Integrations**, open **WeoInvoice** and enter your API key. Optionally choose the VAT exemption M-code from the list (default `M07`) and set the default country (default `PT`).
 2. On a Fluent Forms **payment** form, add the **WeoInvoice** integration feed.
 3. Map the form fields to the WeoInvoice client fields (name, company/entity, email, NIF, address, postcode, city, country), and set a line-item label (e.g. `Donativo`). Add conditional logic if needed.
 4. Enable the feed.

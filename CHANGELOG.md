@@ -7,6 +7,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-03
+
 ### Changed
 
 - The VAT exemption code in the global settings is a list of the Portuguese M-codes that WeoInvoice accepts. Before, it was a text field.
@@ -32,6 +34,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Debug logging is turned on with `OUTSTAND_FLUENTFORM_WEOINVOICE_DEBUG` and redacts personal data.
 - Uninstalling the plugin deletes its global settings.
 
-[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.1...HEAD
+[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.2...HEAD
+[1.0.2]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.1...1.0.2
 [1.0.1]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.0...1.0.1
 [1.0.0]: https://github.com/pixelalbatross/fluentform-weoinvoice/releases/tag/1.0.0

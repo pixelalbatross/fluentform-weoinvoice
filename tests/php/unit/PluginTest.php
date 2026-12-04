@@ -34,4 +34,20 @@ class PluginTest extends WP_UnitTestCase {
 			has_action( 'admin_post_outstand_fluentform_weoinvoice_retry' )
 		);
 	}
+
+	/**
+	 * Loading the text domain points WordPress at the bundled pt_PT translation.
+	 *
+	 * @return void
+	 */
+	public function test_load_textdomain_finds_bundled_translation(): void {
+		global $wp_textdomain_registry;
+
+		Plugin::get_instance()->load_textdomain();
+
+		$path = $wp_textdomain_registry->get( 'fluentform-weoinvoice', 'pt_PT' );
+
+		$this->assertIsString( $path );
+		$this->assertFileExists( $path . 'fluentform-weoinvoice-pt_PT.mo' );
+	}
 }

@@ -45,5 +45,16 @@ class Plugin {
 				$module->register();
 			}
 		}
+
+		add_action( 'init', [ $this, 'load_textdomain' ], 1 );
+	}
+
+	/**
+	 * Loads the bundled translations.
+	 *
+	 * @return void
+	 */
+	public function load_textdomain(): void {
+		load_plugin_textdomain( 'fluentform-weoinvoice', false, dirname( OUTSTAND_FLUENTFORM_WEOINVOICE_BASENAME ) . '/languages' );
 	}
 }

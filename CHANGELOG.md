@@ -7,6 +7,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-12-04
+
 ### Added
 
 - European Portuguese (pt_PT) translation. The plugin loads its translations from its `languages` folder.
@@ -38,7 +40,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Debug logging is turned on with `OUTSTAND_FLUENTFORM_WEOINVOICE_DEBUG` and redacts personal data.
 - Uninstalling the plugin deletes its global settings.
 
-[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.2...HEAD
+[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.3...HEAD
+[1.0.3]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.2...1.0.3
 [1.0.2]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.1...1.0.2
 [1.0.1]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.0...1.0.1
 [1.0.0]: https://github.com/pixelalbatross/fluentform-weoinvoice/releases/tag/1.0.0

@@ -62,15 +62,22 @@ class Feed extends IntegrationManagerController {
 	/**
 	 * Global-settings fields shown on the Fluent Forms integration settings tab.
 	 *
+	 * Fluent Forms 7 shows the valid message whenever the WeoInvoice module is on, because the
+	 * fields stay visible (`hide_on_valid` is false). The message is empty until an API key is
+	 * saved, so the screen does not say that a missing key is saved.
+	 *
 	 * @param  array<string,mixed> $fields Incoming fields.
 	 * @return array<string,mixed>
 	 */
 	public function getGlobalFields( $fields ): array {
+
+		$valid_message = $this->isConfigured() ? __( 'Your WeoInvoice API key is saved.', 'fluentform-weoinvoice' ) : '';
+
 		return [
 			'logo'             => $this->logo,
 			'menu_title'       => __( 'WeoInvoice Settings', 'fluentform-weoinvoice' ),
 			'menu_description' => __( 'Provide your WeoInvoice API key. The document type (invoice, receipt, donation receipt) is decided by your WeoInvoice account/plan — this plugin cannot select it.', 'fluentform-weoinvoice' ),
-			'valid_message'    => __( 'Your WeoInvoice API key is saved.', 'fluentform-weoinvoice' ),
+			'valid_message'    => $valid_message,
 			'invalid_message'  => __( 'Your WeoInvoice API key is not set.', 'fluentform-weoinvoice' ),
 			'save_button_text' => __( 'Save Settings', 'fluentform-weoinvoice' ),
 			'fields'           => [

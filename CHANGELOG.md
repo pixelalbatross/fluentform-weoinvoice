@@ -7,6 +7,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.5] - 2026-12-21
+
+### Fixed
+
+- On Fluent Forms 7, the settings screen no longer says that the API key is saved when no key is saved.
+
 ## [1.0.4] - 2026-12-21
 
 ### Fixed
@@ -46,7 +52,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Debug logging is turned on with `OUTSTAND_FLUENTFORM_WEOINVOICE_DEBUG` and redacts personal data.
 - Uninstalling the plugin deletes its global settings.
 
-[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.4...HEAD
+[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.5...HEAD
+[1.0.5]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.4...1.0.5
 [1.0.4]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.3...1.0.4
 [1.0.3]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.2...1.0.3
 [1.0.2]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.1...1.0.2

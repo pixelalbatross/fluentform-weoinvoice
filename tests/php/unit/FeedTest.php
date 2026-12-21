@@ -138,6 +138,25 @@ class FeedTest extends WP_UnitTestCase {
 	}
 
 	/**
+	 * The valid message shows only when an API key is saved.
+	 *
+	 * @return void
+	 */
+	public function test_global_valid_message_needs_api_key(): void {
+		update_option( Feed::OPTION_KEY, [ 'api_key' => '' ] );
+
+		$fields = ( new Feed( wpFluentForm() ) )->getGlobalFields( [] );
+
+		$this->assertSame( '', $fields['valid_message'] );
+
+		update_option( Feed::OPTION_KEY, [ 'api_key' => 'KEY' ] );
+
+		$fields = ( new Feed( wpFluentForm() ) )->getGlobalFields( [] );
+
+		$this->assertSame( 'Your WeoInvoice API key is saved.', $fields['valid_message'] );
+	}
+
+	/**
 	 * The default country reads the stored value and defaults to PT when empty.
 	 *
 	 * @return void

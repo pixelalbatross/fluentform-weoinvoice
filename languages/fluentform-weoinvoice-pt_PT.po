@@ -76,7 +76,7 @@ msgid ""
 "donation receipt) is decided by your WeoInvoice account/plan — this plugin "
 "cannot select it."
 msgstr ""
-"Indique a sua chave de API do WeoInvoice. O tipo de documento (factura, "
+"Indique a sua chave de API do WeoInvoice. O tipo de documento (fatura, "
 "recibo, recibo de donativo) é definido pela sua conta/plano WeoInvoice — "
 "este plugin não o pode escolher."
 
@@ -127,7 +127,7 @@ msgstr ""
 
 #: includes/Feed.php:98
 msgid "Your WeoInvoice integration is active."
-msgstr "A sua integração com o WeoInvoice está activa."
+msgstr "A sua integração com o WeoInvoice está ativa."
 
 #: includes/Feed.php:99
 msgid "Disconnect"
@@ -205,7 +205,7 @@ msgstr "Estado"
 
 #: includes/Feed.php:249
 msgid "Enable this feed"
-msgstr "Activar este feed"
+msgstr "Ativar este feed"
 
 #: includes/Feed.php:253
 msgid "Conditional Logics"
@@ -214,11 +214,11 @@ msgstr "Lógica condicional"
 #: includes/Feed.php:254
 msgid "Issue the invoice conditionally based on submission values."
 msgstr ""
-"Emitir a factura apenas quando os valores submetidos cumprem as condições."
+"Emitir a fatura apenas quando os valores submetidos cumprem as condições."
 
 #: includes/Feed.php:476
 msgid "— Select a field —"
-msgstr "— Seleccione um campo —"
+msgstr "— Selecione um campo —"
 
 #. translators: %s: the currency code of the payment.
 #: includes/PaymentTrigger.php:152

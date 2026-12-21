@@ -7,6 +7,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.4] - 2026-12-21
+
+### Fixed
+
+- The European Portuguese translation uses the current spelling (fatura, ativar, selecione).
+
 ## [1.0.3] - 2026-12-04
 
 ### Added
@@ -40,7 +46,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Debug logging is turned on with `OUTSTAND_FLUENTFORM_WEOINVOICE_DEBUG` and redacts personal data.
 - Uninstalling the plugin deletes its global settings.
 
-[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.3...HEAD
+[Unreleased]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.4...HEAD
+[1.0.4]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.3...1.0.4
 [1.0.3]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.2...1.0.3
 [1.0.2]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.1...1.0.2
 [1.0.1]: https://github.com/pixelalbatross/fluentform-weoinvoice/compare/1.0.0...1.0.1
